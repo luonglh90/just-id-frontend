@@ -52,7 +52,7 @@ export function HomeInputState({
         </h1>
         <p className="text-xl text-zinc-400 mb-8">Share content that disappears in 2 minutes</p>
 
-        <div className="w-full bg-background border-2 border-black rounded-3xl p-6 mt-12 relative">
+        <div className="w-full max-w-4xl mx-auto bg-background border-2 border-black rounded-3xl p-6 mt-6 relative">
           {isJson && (
             <div className="absolute top-3 right-3 px-2 py-0.5 rounded-md bg-violet-100 text-violet-600 text-[10px] font-black uppercase tracking-wider z-10">
               JSON
