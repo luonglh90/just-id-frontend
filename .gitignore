@@ -24,3 +24,7 @@ lerna-debug.log*
 .tmp
 .pnpm-store
 .vscode/settings.json
+
+# GDV AI-KIT, local files
+.ai-local/
+CLAUDE.local.md
